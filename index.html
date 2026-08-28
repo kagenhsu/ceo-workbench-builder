@@ -35,6 +35,18 @@
           </div>
           <div class="hero-panel" aria-label="Skill 核心概念">
             <div class="panel-kicker">THE OPERATING BRIEF</div>
+            <div class="cockpit-sketch" aria-label="CEO 駕駛艙示意圖">
+              <div class="sketch-top"><span>CEO cockpit</span><span class="sketch-live">● LIVE</span></div>
+              <div class="sketch-body">
+                <div class="sketch-side"><i></i><i></i><i></i><i></i></div>
+                <div class="sketch-main">
+                  <div class="sketch-heading"><b>今天需要你知道</b><span>08:30</span></div>
+                  <div class="sketch-metrics"><span></span><span></span><span></span></div>
+                  <div class="sketch-alert"><b>⚠</b><span><strong>大客戶 3 天未跟進</strong><small>建議：今天安排負責人回覆</small></span><em>決策</em></div>
+                  <div class="sketch-task"><span></span><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
             <div class="panel-line"><span>01</span><strong>Who</strong><small>誰在用</small></div>
             <div class="panel-line"><span>02</span><strong>What</strong><small>每天處理什麼</small></div>
             <div class="panel-line"><span>03</span><strong>How</strong><small>事情怎麼運作</small></div>
@@ -43,12 +55,41 @@
           </div>
         </section>
 
-        <section class="trust-strip" aria-label="產品定位">
-          <span>Codex／Claude Code 共用</span>
-          <span>Web first</span>
-          <span>可長期訪問</span>
-          <span>流程優先</span>
-        </section>
+      <section class="trust-strip" aria-label="產品定位">
+        <span>Codex／Claude Code 共用</span>
+        <span>Web first</span>
+        <span>可長期訪問</span>
+        <span>流程優先</span>
+      </section>
+
+      <section class="system-map-section" id="system-map">
+        <div class="system-map-heading">
+          <p class="eyebrow">THE SYSTEM, NOT THE SCREEN</p>
+          <h2>一張圖看懂<br /><span>工作台怎麼運作</span></h2>
+          <p>前端只是入口。真正的系統會把紀錄變成可執行的工作，再把結果帶回下一輪判斷。</p>
+        </div>
+        <div class="system-map" aria-label="從輸入到結果的系統示意圖">
+          <div class="map-column map-input">
+            <div class="map-label">INPUT / 輸入</div>
+            <div class="map-item"><b>✦</b><span>靈感／紀錄<small>需求、觀察、選題</small></span></div>
+            <div class="map-item"><b>◎</b><span>工作資料<small>人、事、時、地、物</small></span></div>
+            <div class="map-source-note">每筆資料保留來源、時間與負責人</div>
+          </div>
+          <div class="map-connector"><span>→</span><small>整理</small></div>
+          <div class="map-core">
+            <div class="core-orbit orbit-one"></div>
+            <div class="core-orbit orbit-two"></div>
+            <div class="core-label"><span>WORKFLOW</span><strong>工作台</strong><small>腳本／安排／確認</small></div>
+          </div>
+          <div class="map-connector"><span>→</span><small>執行</small></div>
+          <div class="map-column map-output">
+            <div class="map-label">OUTPUT / 結果</div>
+            <div class="map-item"><b>✓</b><span>發布／通知<small>對象、內容、時間</small></span></div>
+            <div class="map-item"><b>∿</b><span>數據／復盤<small>進度、風險、下一步</small></span></div>
+            <div class="map-source-note">結果回到系統，形成下一輪判斷</div>
+          </div>
+        </div>
+      </section>
 
         <section class="content-section" id="questions">
           <div class="section-heading">
@@ -61,24 +102,32 @@
               <div class="card-number">01</div>
               <h3>誰在用？</h3>
               <p>是學校、職場、創業還是創作？實際角色是誰？誰輸入資料、誰查看結果、誰確認發布或通知？</p>
+              <div class="question-visual visual-who" aria-label="使用者與權限示意圖"><span class="person person-main">CEO</span><span class="person">主管</span><span class="person">執行者</span><i class="access-line"></i></div>
+              <div class="card-detail"><b>先定義</b><span>角色、權限、責任邊界</span></div>
               <span class="card-tag">使用者／角色</span>
             </article>
             <article class="question-card">
               <div class="card-number">02</div>
               <h3>每天反覆處理什麼？</h3>
               <p>是課程項目、工作項目、專案項目、選題，還是其他工作單位？一個項目需要哪些基本資料？</p>
+              <div class="question-visual visual-object" aria-label="工作對象示意圖"><span>課程</span><span>工作</span><span class="object-active">專案</span><span>選題</span></div>
+              <div class="card-detail"><b>先命名</b><span>每個工作單位的基本資料</span></div>
               <span class="card-tag">工作對象</span>
             </article>
             <article class="question-card">
               <div class="card-number">03</div>
               <h3>事情怎麼運作？</h3>
               <p>從紀錄／靈感如何變成腳本／任務？如何安排、發布或通知？發布後如何記錄數據？什麼條件算完成？</p>
+              <div class="question-visual visual-route" aria-label="流程狀態示意圖"><span class="route-dot active"></span><i></i><span class="route-dot"></span><i></i><span class="route-dot"></span><i></i><span class="route-dot"></span></div>
+              <div class="card-detail"><b>先畫流程</b><span>狀態、轉移、時間與負責人</span></div>
               <span class="card-tag">狀態／責任</span>
             </article>
             <article class="question-card featured">
               <div class="card-number">04</div>
               <h3>最後看到什麼？</h3>
               <p>最後要看進度、風險、成效、阻塞、待決事項或復盤？哪些結果會觸發下一個動作？</p>
+              <div class="question-visual visual-outcome" aria-label="進度與風險示意圖"><div class="outcome-ring"><strong>72</strong><small>%</small></div><div class="outcome-bars"><i></i><i></i><i></i></div><b class="outcome-risk">2 個待介入</b></div>
+              <div class="card-detail"><b>先定義結果</b><span>進度、風險、成效與下一步</span></div>
               <span class="card-tag">結果／下一步</span>
             </article>
           </div>
@@ -95,30 +144,35 @@
               <div class="step-top"><span>01</span><i>✦</i></div>
               <h3>靈感／紀錄</h3>
               <p>收進想法、需求、觀察或選題，保留來源、建立者與時間。</p>
+              <div class="step-detail"><b>輸入</b><span>一句想法或一筆觀察</span><b>輸出</b><span>可追蹤的原始紀錄</span></div>
             </div>
             <div class="flow-arrow">→</div>
             <div class="workflow-step">
               <div class="step-top"><span>02</span><i>↗</i></div>
               <h3>腳本／任務</h3>
               <p>寫成目的、步驟、負責人、期限、交付物與驗收條件。</p>
+              <div class="step-detail"><b>輸入</b><span>已確認的工作對象</span><b>輸出</b><span>可執行的任務腳本</span></div>
             </div>
             <div class="flow-arrow">→</div>
             <div class="workflow-step">
               <div class="step-top"><span>03</span><i>◉</i></div>
               <h3>發布／通知</h3>
               <p>設定對象、內容、時間與確認人，高風險動作不可自動越權。</p>
+              <div class="step-detail"><b>輸入</b><span>腳本、對象與時間</span><b>輸出</b><span>已確認的發布事件</span></div>
             </div>
             <div class="flow-arrow">→</div>
             <div class="workflow-step">
               <div class="step-top"><span>04</span><i>∿</i></div>
               <h3>數據</h3>
               <p>發布後持續記錄實際結果、回應、進度或投入，附上來源與時間。</p>
+              <div class="step-detail"><b>輸入</b><span>實際回應與變化</span><b>輸出</b><span>可比較的結果資料</span></div>
             </div>
             <div class="flow-arrow">→</div>
             <div class="workflow-step final-step">
               <div class="step-top"><span>05</span><i>✓</i></div>
               <h3>復盤</h3>
               <p>比較目標與結果，整理風險、阻塞、學習與下一步。</p>
+              <div class="step-detail"><b>輸入</b><span>目標、數據與事件紀錄</span><b>輸出</b><span>下一輪的判斷與行動</span></div>
             </div>
           </div>
         </section>
