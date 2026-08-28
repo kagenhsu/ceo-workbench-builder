@@ -4,22 +4,46 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="開發者要先回答的四個問題，整理成可執行的產品 brief" />
-    <title>四個問題｜CEO Workbench Builder</title>
+    <title>四個問題｜CEO 駕駛艙</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body class="docs-site">
     <div class="docs-shell">
       <aside class="docs-sidebar">
-        <a class="docs-sidebar-brand" href="./index.html"><span class="brand-mark">CW</span><span><strong>CEO Workbench</strong><small>Builder docs</small></span></a>
-        <p class="docs-nav-label">開發前</p>
-        <nav class="docs-sidebar-nav" aria-label="文件導覽">
-          <a href="./questions.html" aria-current="page">四個問題</a><a href="./workflow.html">工作流程</a><a href="./roles.html">角色插圖</a><a href="./references.html">靈感庫</a><a href="./pipeline.html">開發管線</a><a href="./use.html">使用方式</a><a href="./install.html">安裝教學</a>
-        </nav>
-        <p class="docs-nav-label">參考</p>
-        <a class="docs-sidebar-link" href="./details.html">詳細說明</a><a class="docs-sidebar-link" href="./SKILL.md">開啟 SKILL.md ↗</a>
+        <a class="docs-sidebar-brand" href="./index.html">
+          <img class="brand-logo" src="./assets/ceo-cockpit-logo-v4.png" alt="CEO 駕駛艙標誌" />
+          <span><strong>CEO 駕駛艙</strong><small>開發 Skill</small></span>
+        </a>
+          <p class="docs-nav-label">開始</p>
+          <nav class="docs-sidebar-nav" aria-label="開始">
+            <a class="docs-sidebar-link" href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>網站首頁</span></a>
+            <a class="docs-sidebar-link" href="./install.html"><span class="nav-icon" aria-hidden="true">◌</span><span>安裝教學</span></a>
+            <a class="docs-sidebar-link" href="./use.html"><span class="nav-icon" aria-hidden="true">?</span><span>使用教學</span></a>
+            <a class="docs-sidebar-link" href="./prompts.html"><span class="nav-icon" aria-hidden="true">✎</span><span>提示詞中心</span></a>
+            <a class="docs-sidebar-link" href="./safety.html"><span class="nav-icon" aria-hidden="true">!</span><span>安全邊界</span></a>
+          </nav>
+          <p class="docs-nav-label">認識</p>
+          <nav class="docs-sidebar-nav" aria-label="認識">
+            <a class="docs-sidebar-link" href="./skill.html"><span class="nav-icon" aria-hidden="true">✦</span><span>Skill 功能</span></a>
+            <a class="docs-sidebar-link" href="./roles.html"><span class="nav-icon" aria-hidden="true">◎</span><span>角色與責任</span></a>
+            <a class="docs-sidebar-link" href="./references.html"><span class="nav-icon" aria-hidden="true">◈</span><span>靈感庫</span></a>
+          </nav>
+          <p class="docs-nav-label">方法</p>
+          <nav class="docs-sidebar-nav" aria-label="方法">
+            <a class="docs-sidebar-link" href="./questions.html" aria-current="page"><span class="nav-icon" aria-hidden="true">01</span><span>四項藍圖</span></a>
+            <a class="docs-sidebar-link" href="./details.html"><span class="nav-icon" aria-hidden="true">↔</span><span>推・看・決・令</span></a>
+            <a class="docs-sidebar-link" href="./workflow.html"><span class="nav-icon" aria-hidden="true">→</span><span>完整流程</span></a>
+          </nav>
+          <p class="docs-nav-label">開發</p>
+          <nav class="docs-sidebar-nav" aria-label="開發">
+            <a class="docs-sidebar-link" href="./pipeline.html"><span class="nav-icon" aria-hidden="true">⌘</span><span>開發方法</span></a>
+            <a class="docs-sidebar-link" href="./templates.html"><span class="nav-icon" aria-hidden="true">▦</span><span>模板與案例</span></a>
+            <a class="docs-sidebar-link" href="./definition.html"><span class="nav-icon" aria-hidden="true">✓</span><span>完成驗收</span></a>
+            <a class="docs-sidebar-link" href="./optimization.html"><span class="nav-icon" aria-hidden="true">↻</span><span>驗收與優化</span></a>
+          </nav>
       </aside>
       <div class="docs-main">
-        <header class="docs-topbar"><div class="docs-breadcrumbs"><a href="./index.html">CEO Workbench Builder</a><span>/</span><span>四個問題</span></div><a class="docs-top-action" href="./install.html">下一步：安裝與使用 ↗</a></header>
+        <header class="docs-topbar"><div class="docs-breadcrumbs"><a href="./index.html">CEO 駕駛艙</a><span>/</span><span>四個問題</span></div><a class="docs-top-action" href="./install.html">下一步：安裝與使用 ↗</a></header>
         <main class="docs-article">
           <section class="docs-article-hero"><p class="eyebrow">01 / BEFORE GENERATION</p><h1>開發者要先回答的<br /><em>四個問題</em></h1><p class="docs-article-lead">不要先生成畫面，先把使用者、工作單位、運作流程與完成結果說清楚，答案會成為後續設計與開發的共同輸入</p></section>
           <section class="docs-article-section"><figure class="topic-explainer topic-explainer-questions"><img src="./assets/questions-explainer-v1.png" alt="四個問題去背說明圖：誰在用、每天反覆處理什麼、事情怎麼運作、最後看到什麼" /><figcaption><b>四個問題說明圖</b><span>先釐清產品，再開始設計與開發</span></figcaption></figure><div class="question-board" aria-label="開發者需求釐清面板">
@@ -29,8 +53,9 @@
             <article class="question-row question-row-green"><div class="question-index">04</div><div class="question-prompt"><p class="question-kicker">WHAT GOOD LOOKS LIKE</p><h3>最後看到什麼？</h3><p>最後要看進度、風險、成效、阻塞、待決事項或復盤？哪些結果會觸發下一個動作？</p></div><div class="question-answer"><b>開發者要回答</b><span>結果指標、判斷門檻、風險與下一步</span></div><div class="question-output"><b>會影響</b><span>儀表板、提醒、報表與復盤</span></div></article>
           </div><div class="question-board-footer"><b>四問完成後才進入設計</b><span>答案會被整理成產品 brief，接著才進入設計源文件與開發交接</span><strong>BRIEF → DESIGN → BUILD</strong></div></section>
         </main>
-        <footer class="footer"><span>CEO Workbench Builder</span><span>Questions before screens</span></footer>
+        <footer class="footer"><span>CEO 駕駛艙</span><span>Questions before screens</span></footer>
       </div>
     </div>
+      <script src="./site.js" defer></script>
   </body>
 </html>

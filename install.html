@@ -1,9 +1,43 @@
 <!doctype html>
 <html lang="zh-Hant">
-  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="CEO Workbench Builder 的安裝教學與安裝使用提示詞" /><title>安裝教學｜CEO Workbench Builder</title><link rel="stylesheet" href="./styles.css" /></head>
-  <body class="docs-site"><div class="docs-shell"><aside class="docs-sidebar"><a class="docs-sidebar-brand" href="./index.html"><span class="brand-mark">CW</span><span><strong>CEO Workbench</strong><small>Builder docs</small></span></a><p class="docs-nav-label">開發前</p><nav class="docs-sidebar-nav" aria-label="文件導覽"><a href="./questions.html">四個問題</a><a href="./workflow.html">工作流程</a><a href="./roles.html">角色插圖</a><a href="./references.html">靈感庫</a><a href="./pipeline.html">開發管線</a><a href="./use.html">使用方式</a><a href="./install.html" aria-current="page">安裝教學</a></nav><p class="docs-nav-label">參考</p><a class="docs-sidebar-link" href="./details.html">詳細說明</a><a class="docs-sidebar-link" href="./SKILL.md">開啟 SKILL.md ↗</a></aside><div class="docs-main"><header class="docs-topbar"><div class="docs-breadcrumbs"><a href="./index.html">CEO Workbench Builder</a><span>/</span><span>安裝教學</span></div><a class="docs-top-action" href="./skill.html">查看 Skill 規範 ↗</a></header><main class="docs-article"><section class="docs-article-hero"><p class="eyebrow">04 / INSTALL & USE</p><h1>安裝一次，<br /><em>每次都能使用</em></h1><p class="docs-article-lead">先把 Skill 放進正確目錄，再用提示詞要求 AI 先檢查、先提問、先整理 brief，最後才開始開發</p></section><section class="docs-article-section"><figure class="install-figure"><img src="./assets/install-explainer-v2.png" alt="去背安裝 Skill 詳細說明圖：下載或 Clone、放入 skills、啟用 Skill、回答四問、確認 brief" /><figcaption><b>安裝與啟用明圖</b><span>圖片內已標示從下載到確認 brief 的順序</span></figcaption></figure><div class="install-details"><div class="install-detail-row"><b>01</b><strong>安裝 Skill</strong><p>下載或 clone GitHub 專案，把整個資料夾放進對應的 skills 目錄</p><div class="guide-path"><span>Codex</span><code>%USERPROFILE%\\.codex\\skills\\ceo-workbench-builder</code></div><div class="guide-path"><span>Claude Code</span><code>專案\\.claude\\skills\\ceo-workbench-builder</code></div></div><div class="install-detail-row"><b>02</b><strong>啟用並回答四問</strong><p>在新對話或新專案中啟用 Skill，先回答誰在用、處理什麼、流程怎麼跑、最後看什麼</p></div><div class="install-detail-row"><b>03</b><strong>確認 brief 後開發</strong><p>確認產品 brief 後才建立 Web 系統，完成 Web 驗收與穩定網址後再進入手機 App</p><div class="guide-flow"><span>四問</span><i>→</i><span>Brief</span><i>→</i><span>Web</span><i>→</i><span>App</span></div></div></div></section><section class="docs-article-section"><h2>可以直接複製的提示詞</h2><div class="prompt-pair"><article class="prompt-card prompt-card-install"><div class="prompt-card-head"><span>安裝提示詞</span><b>INSTALL</b></div><p>先讓 AI 檢查環境與路徑，再由開發者確認是否執行安裝</p><pre><code>你是 Codex，請直接從 GitHub Repository https://github.com/kagenhsu/ceo-workbench-builder 安裝並啟用 ceo-workbench-builder。請先檢查 %USERPROFILE%\\.codex\\skills\\ceo-workbench-builder 是否已存在；若不存在，直接 clone 到該目錄，若已存在，先確認是否來自這個 Repository，只更新相關檔案，不要刪除或覆蓋其他 Skill。安裝完成後請讀取 SKILL.md，回報安裝結果與可使用的 Skill 名稱 $ceo-workbench-builder</code></pre></article><article class="prompt-card prompt-card-use"><div class="prompt-card-head"><span>使用提示詞</span><b>USE</b></div><p>要求 AI 先釐清需求，再整理 brief，最後才進入設計與開發</p><pre><code>/ceo-workbench-builder
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="CEO 駕駛艙 的安裝教學與安裝使用提示詞" /><title>安裝教學｜CEO 駕駛艙</title><link rel="stylesheet" href="./styles.css" /></head>
+  <body class="docs-site"><div class="docs-shell">
+      <aside class="docs-sidebar">
+        <a class="docs-sidebar-brand" href="./index.html">
+          <img class="brand-logo" src="./assets/ceo-cockpit-logo-v4.png" alt="CEO 駕駛艙標誌" />
+          <span><strong>CEO 駕駛艙</strong><small>開發 Skill</small></span>
+        </a>
+          <p class="docs-nav-label">開始</p>
+          <nav class="docs-sidebar-nav" aria-label="開始">
+            <a class="docs-sidebar-link" href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>網站首頁</span></a>
+            <a class="docs-sidebar-link" href="./install.html" aria-current="page"><span class="nav-icon" aria-hidden="true">◌</span><span>安裝教學</span></a>
+            <a class="docs-sidebar-link" href="./use.html"><span class="nav-icon" aria-hidden="true">?</span><span>使用教學</span></a>
+            <a class="docs-sidebar-link" href="./prompts.html"><span class="nav-icon" aria-hidden="true">✎</span><span>提示詞中心</span></a>
+            <a class="docs-sidebar-link" href="./safety.html"><span class="nav-icon" aria-hidden="true">!</span><span>安全邊界</span></a>
+          </nav>
+          <p class="docs-nav-label">認識</p>
+          <nav class="docs-sidebar-nav" aria-label="認識">
+            <a class="docs-sidebar-link" href="./skill.html"><span class="nav-icon" aria-hidden="true">✦</span><span>Skill 功能</span></a>
+            <a class="docs-sidebar-link" href="./roles.html"><span class="nav-icon" aria-hidden="true">◎</span><span>角色與責任</span></a>
+            <a class="docs-sidebar-link" href="./references.html"><span class="nav-icon" aria-hidden="true">◈</span><span>靈感庫</span></a>
+          </nav>
+          <p class="docs-nav-label">方法</p>
+          <nav class="docs-sidebar-nav" aria-label="方法">
+            <a class="docs-sidebar-link" href="./questions.html"><span class="nav-icon" aria-hidden="true">01</span><span>四項藍圖</span></a>
+            <a class="docs-sidebar-link" href="./details.html"><span class="nav-icon" aria-hidden="true">↔</span><span>推・看・決・令</span></a>
+            <a class="docs-sidebar-link" href="./workflow.html"><span class="nav-icon" aria-hidden="true">→</span><span>完整流程</span></a>
+          </nav>
+          <p class="docs-nav-label">開發</p>
+          <nav class="docs-sidebar-nav" aria-label="開發">
+            <a class="docs-sidebar-link" href="./pipeline.html"><span class="nav-icon" aria-hidden="true">⌘</span><span>開發方法</span></a>
+            <a class="docs-sidebar-link" href="./templates.html"><span class="nav-icon" aria-hidden="true">▦</span><span>模板與案例</span></a>
+            <a class="docs-sidebar-link" href="./definition.html"><span class="nav-icon" aria-hidden="true">✓</span><span>完成驗收</span></a>
+            <a class="docs-sidebar-link" href="./optimization.html"><span class="nav-icon" aria-hidden="true">↻</span><span>驗收與優化</span></a>
+          </nav>
+      </aside><div class="docs-main"><header class="docs-topbar"><div class="docs-breadcrumbs"><a href="./index.html">CEO 駕駛艙</a><span>/</span><span>安裝教學</span></div><a class="docs-top-action" href="./skill.html">查看 Skill 規範 ↗</a></header><main class="docs-article"><section class="docs-article-hero"><p class="eyebrow">04 / INSTALL & USE</p><h1>安裝一次，<br /><em>每次都能使用</em></h1><p class="docs-article-lead">先把 Skill 放進正確目錄，再用提示詞要求 AI 先檢查、先提問、先整理 brief，最後才開始開發</p></section><section class="docs-article-section"><figure class="install-figure"><img src="./assets/install-explainer-v2.png" alt="去背安裝 Skill 詳細說明圖：下載或 Clone、放入 skills、啟用 Skill、回答四問、確認 brief" /><figcaption><b>安裝與啟用明圖</b><span>圖片內已標示從下載到確認 brief 的順序</span></figcaption></figure><div class="install-details"><div class="install-detail-row"><b>01</b><strong>安裝 Skill</strong><p>下載或 clone GitHub 專案，把整個資料夾放進對應的 skills 目錄</p><div class="guide-path"><span>Codex</span><code>%USERPROFILE%\\.codex\\skills\\ceo-workbench-builder</code></div><div class="guide-path"><span>Claude Code</span><code>專案\\.claude\\skills\\ceo-workbench-builder</code></div></div><div class="install-detail-row"><b>02</b><strong>啟用並回答四問</strong><p>在新對話或新專案中啟用 Skill，先回答誰在用、處理什麼、流程怎麼跑、最後看什麼</p></div><div class="install-detail-row"><b>03</b><strong>確認 brief 後開發</strong><p>確認產品 brief 後才建立 Web 系統，完成 Web 驗收與穩定網址後再進入手機 App</p><div class="guide-flow"><span>四問</span><i>→</i><span>Brief</span><i>→</i><span>Web</span><i>→</i><span>App</span></div></div></div></section><section class="docs-article-section"><h2>可以直接複製的提示詞</h2><div class="prompt-pair"><article class="prompt-card prompt-card-install"><div class="prompt-card-head"><span>安裝提示詞</span><b>INSTALL</b></div><p>先讓 AI 檢查環境與路徑，再由開發者確認是否執行安裝</p><pre><code>你是 Codex，請直接從 GitHub Repository https://github.com/kagenhsu/ceo-workbench-builder 安裝並啟用 ceo-workbench-builder。請先檢查 %USERPROFILE%\\.codex\\skills\\ceo-workbench-builder 是否已存在；若不存在，直接 clone 到該目錄，若已存在，先確認是否來自這個 Repository，只更新相關檔案，不要刪除或覆蓋其他 Skill。安裝完成後請讀取 SKILL.md，回報安裝結果與可使用的 Skill 名稱 /ceo-workbench-builder</code></pre></article><article class="prompt-card prompt-card-use"><div class="prompt-card-head"><span>使用提示詞</span><b>USE</b></div><p>要求 AI 先釐清需求，再整理 brief，最後才進入設計與開發</p><pre><code>/ceo-workbench-builder
 /pm-workbench-planner
 /grill-me
 
-先不要寫程式，請一次問我一個問題，釐清目標用戶、核心場景、頁面結構、大圖比例、卡片層級、顏色變量、字體層級與組件狀態。完成後整理產品 brief，等我確認後才開始設計與開發</code></pre></article></div></section></main><footer class="footer"><span>CEO Workbench Builder</span><span>Install once, use every time</span></footer></div></div></body>
+先不要寫程式，請一次問我一個問題，釐清目標用戶、核心場景、頁面結構、大圖比例、卡片層級、顏色變量、字體層級與組件狀態。完成後整理產品 brief，等我確認後才開始設計與開發</code></pre></article></div></section></main><footer class="footer"><span>CEO 駕駛艙</span><span>Install once, use every time</span></footer></div></div>    <script src="./site.js" defer></script>
+  </body>
 </html>

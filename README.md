@@ -14,6 +14,14 @@ CEO／老闆情境會再呈現為：
 推 → 看 → 決 → 令
 ```
 
+一人公司 CEO 另有獨立模式：
+
+```text
+焦點 → 安排 → 執行 → 回收 → 復盤
+```
+
+一人模式不套用主管分派與員工管理介面，而是讓同一個人快速完成判斷、執行、數據回收與下一步決定
+
 ## 安裝方式
 
 先從 GitHub 下載或 clone 本專案，將整個資料夾命名為 `ceo-workbench-builder`，放到 AI 開發工具能讀取的 skills 目錄
@@ -43,7 +51,7 @@ Windows 使用者可放在：
 在 Codex 或 Claude Code 的新對話中輸入：
 
 ```text
-請使用 $ceo-workbench-builder
+請使用 /ceo-workbench-builder
 先不要寫程式，先問我四個問題，再等我確認產品 brief
 ```
 
@@ -72,7 +80,7 @@ Windows 使用者可放在：
 使用方式：
 
 ```text
-請使用 $grill-me，先一次問我一個問題，釐清這個 CEO／老闆工作台要做什麼
+請使用 /grill-me，先一次問我一個問題，釐清這個 CEO／老闆工作台要做什麼
 ```
 
 每題都要等使用者回答，再進入下一題；能從專案檔案確認的內容，AI 應先自行查看，不重複詢問
@@ -90,7 +98,7 @@ npx impeccable install --providers=codex --scope=global
 安裝後重新開啟 Codex，使用方式：
 
 ```text
-請使用 $impeccable，先檢查目前頁面的資訊層級、響應式與可讀性，再列出需要修改的項目
+請使用 /impeccable，先檢查目前頁面的資訊層級、響應式與可讀性，再列出需要修改的項目
 ```
 
 建議執行順序是 `grill-me` → `ceo-workbench-builder` → `impeccable` → 驗收；兩個協作 Skill 都不能取代產品負責人確認 brief，也不能代替 CEO 做正式決策
@@ -108,7 +116,7 @@ npx impeccable install --providers=codex --scope=global
 使用方式：
 
 ```text
-請使用 $pm-workbench-planner，先整理 PM 開發包，再規劃設計稿、MCP、Agent 與開發驗收
+請使用 /pm-workbench-planner，先整理 PM 開發包，再規劃設計稿、MCP、Agent 與開發驗收
 ```
 
 它會要求交付產品 brief、流程狀態、設計稿交接規範、MCP 權限與錯誤回復、Agent 任務輸入輸出，以及 Web 與手機 App 的共用規則與平台分流

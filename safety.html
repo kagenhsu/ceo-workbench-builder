@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CEO 駕駛艙 Skill 的 AI、MCP、權限與高風險操作安全邊界" />
+    <title>安全邊界｜CEO 駕駛艙</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="docs-site">
+    <div class="docs-shell">
+      <aside class="docs-sidebar">
+        <a class="docs-sidebar-brand" href="./index.html">
+          <img class="brand-logo" src="./assets/ceo-cockpit-logo-v4.png" alt="CEO 駕駛艙標誌" />
+          <span><strong>CEO 駕駛艙</strong><small>開發 Skill</small></span>
+        </a>
+          <p class="docs-nav-label">開始</p>
+          <nav class="docs-sidebar-nav" aria-label="開始">
+            <a class="docs-sidebar-link" href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>網站首頁</span></a>
+            <a class="docs-sidebar-link" href="./install.html"><span class="nav-icon" aria-hidden="true">◌</span><span>安裝教學</span></a>
+            <a class="docs-sidebar-link" href="./use.html"><span class="nav-icon" aria-hidden="true">?</span><span>使用教學</span></a>
+            <a class="docs-sidebar-link" href="./prompts.html"><span class="nav-icon" aria-hidden="true">✎</span><span>提示詞中心</span></a>
+            <a class="docs-sidebar-link" href="./safety.html" aria-current="page"><span class="nav-icon" aria-hidden="true">!</span><span>安全邊界</span></a>
+          </nav>
+          <p class="docs-nav-label">認識</p>
+          <nav class="docs-sidebar-nav" aria-label="認識">
+            <a class="docs-sidebar-link" href="./skill.html"><span class="nav-icon" aria-hidden="true">✦</span><span>Skill 功能</span></a>
+            <a class="docs-sidebar-link" href="./roles.html"><span class="nav-icon" aria-hidden="true">◎</span><span>角色與責任</span></a>
+            <a class="docs-sidebar-link" href="./references.html"><span class="nav-icon" aria-hidden="true">◈</span><span>靈感庫</span></a>
+          </nav>
+          <p class="docs-nav-label">方法</p>
+          <nav class="docs-sidebar-nav" aria-label="方法">
+            <a class="docs-sidebar-link" href="./questions.html"><span class="nav-icon" aria-hidden="true">01</span><span>四項藍圖</span></a>
+            <a class="docs-sidebar-link" href="./details.html"><span class="nav-icon" aria-hidden="true">↔</span><span>推・看・決・令</span></a>
+            <a class="docs-sidebar-link" href="./workflow.html"><span class="nav-icon" aria-hidden="true">→</span><span>完整流程</span></a>
+          </nav>
+          <p class="docs-nav-label">開發</p>
+          <nav class="docs-sidebar-nav" aria-label="開發">
+            <a class="docs-sidebar-link" href="./pipeline.html"><span class="nav-icon" aria-hidden="true">⌘</span><span>開發方法</span></a>
+            <a class="docs-sidebar-link" href="./templates.html"><span class="nav-icon" aria-hidden="true">▦</span><span>模板與案例</span></a>
+            <a class="docs-sidebar-link" href="./definition.html"><span class="nav-icon" aria-hidden="true">✓</span><span>完成驗收</span></a>
+            <a class="docs-sidebar-link" href="./optimization.html"><span class="nav-icon" aria-hidden="true">↻</span><span>驗收與優化</span></a>
+          </nav>
+      </aside>
+      <div class="docs-main">
+        <header class="docs-topbar"><div class="docs-breadcrumbs"><a href="./index.html">CEO 駕駛艙</a><span>/</span><span>安全邊界</span></div><a class="docs-top-action" href="./skill.html">查看 Skill 功能 ↗</a></header>
+        <main class="docs-article">
+          <section class="docs-article-hero"><p class="eyebrow">START / SAFETY BOUNDARY</p><h1>AI 可以協助判斷<br /><em>不能代替負責人決定</em></h1><p class="docs-article-lead">安全邊界把 AI 建議、正式資料、通知、發布與高風險操作分開，確保每個動作都有權限、確認與紀錄</p></section>
+          <section class="docs-article-section"><h2>四個安全原則</h2><div class="standalone-table"><div class="standalone-table-row"><b>01</b><strong>先引用，再建議</strong><span>AI 先列出事實、來源、時間與證據，再標示推論、建議或待確認</span></div><div class="standalone-table-row"><b>02</b><strong>正式決策由人確認</strong><span>AI 可以提出方案，但 CEO 或授權角色必須明確同意、修改、否決或延後</span></div><div class="standalone-table-row"><b>03</b><strong>外部動作先停在確認</strong><span>MCP 預設只讀，通知、發布、付款、刪除與對外承諾都需要明確確認</span></div><div class="standalone-table-row"><b>04</b><strong>資料不足就待確認</strong><span>資料缺少、過期或互相矛盾時，不自行補猜，也不把模型語氣當成可信度</span></div></div></section>
+          <section class="docs-article-section"><h2>誰可以做什麼</h2><div class="standalone-grid"><article class="standalone-note"><b>AI advisor</b><span>整理已授權資料、指出異常、提出可追溯的建議，不直接寫入正式決策或發送通知</span></article><article class="standalone-note"><b>CEO／產品負責人</b><span>確認 brief、正式決策、任務通知與對外承諾，並保留決策時間與原因</span></article><article class="standalone-note"><b>MCP／Agent</b><span>依照任務範圍讀取設計與資料，標示工具、權限、輸出、限制與失敗回復</span></article><article class="standalone-note"><b>系統</b><span>保存來源、時間、責任人、狀態與 audit log，讓每個結果都能回查</span></article></div></section>
+          <section class="docs-article-section"><div class="resource-note"><b>不可做的事</b><span>不得由 AI 推論員工人格、情緒、忠誠度或工作態度，也不得把缺少資料的結果包裝成確定結論</span></div></section>
+        </main>
+        <footer class="footer"><span>CEO 駕駛艙</span><span>Human confirmation stays in the loop</span></footer>
+      </div>
+    </div>
+      <script src="./site.js" defer></script>
+  </body>
+</html>

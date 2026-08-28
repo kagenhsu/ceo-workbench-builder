@@ -3,112 +3,95 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="CEO／老闆工作台詳細說明：從靈感、腳本、發布、數據到復盤的完整工作流程" />
-    <title>工作台怎麼運作｜CEO Workbench Builder</title>
+    <meta name="description" content="CEO／老闆工作台的推、看、決、令四個操作區與介面呈現方式" />
+    <title>工作台怎麼運作｜CEO 駕駛艙</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body class="docs-site site-detail">
-    <div class="page-shell">
+    <div class="docs-shell">
       <aside class="docs-sidebar">
-        <a class="docs-sidebar-brand" href="./index.html"><span class="brand-mark">CW</span><span><strong>CEO Workbench</strong><small>Builder docs</small></span></a>
-        <p class="docs-nav-label">開發前</p>
-        <nav class="docs-sidebar-nav" aria-label="文件導覽">
-          <a href="./questions.html">四個問題</a>
-          <a href="./workflow.html">工作流程</a>
-          <a href="./roles.html">角色插圖</a>
-          <a href="./references.html">靈感庫</a>
-          <a href="./pipeline.html">開發管線</a>
-          <a href="./use.html">使用方式</a>
-          <a href="./install.html">安裝教學</a>
+        <a class="docs-sidebar-brand" href="./index.html">
+          <img class="brand-logo" src="./assets/ceo-cockpit-logo-v4.png" alt="CEO 駕駛艙標誌" />
+          <span><strong>CEO 駕駛艙</strong><small>開發 Skill</small></span>
+        </a>
+        <p class="docs-nav-label">開始</p>
+        <nav class="docs-sidebar-nav" aria-label="開始">
+          <a class="docs-sidebar-link" href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>網站首頁</span></a>
+          <a class="docs-sidebar-link" href="./install.html"><span class="nav-icon" aria-hidden="true">◌</span><span>安裝教學</span></a>
+          <a class="docs-sidebar-link" href="./use.html"><span class="nav-icon" aria-hidden="true">?</span><span>使用教學</span></a>
+          <a class="docs-sidebar-link" href="./prompts.html"><span class="nav-icon" aria-hidden="true">✎</span><span>提示詞中心</span></a>
+          <a class="docs-sidebar-link" href="./safety.html"><span class="nav-icon" aria-hidden="true">!</span><span>安全邊界</span></a>
         </nav>
-        <p class="docs-nav-label">參考</p>
-        <a class="docs-sidebar-link" href="./details.html" aria-current="page">詳細說明</a>
-        <a class="docs-sidebar-link" href="./SKILL.md">開啟 SKILL.md ↗</a>
+        <p class="docs-nav-label">認識</p>
+        <nav class="docs-sidebar-nav" aria-label="認識">
+          <a class="docs-sidebar-link" href="./skill.html"><span class="nav-icon" aria-hidden="true">✦</span><span>Skill 功能</span></a>
+          <a class="docs-sidebar-link" href="./roles.html"><span class="nav-icon" aria-hidden="true">◎</span><span>角色與責任</span></a>
+          <a class="docs-sidebar-link" href="./references.html"><span class="nav-icon" aria-hidden="true">◈</span><span>靈感庫</span></a>
+        </nav>
+        <p class="docs-nav-label">方法</p>
+        <nav class="docs-sidebar-nav" aria-label="方法">
+          <a class="docs-sidebar-link" href="./questions.html"><span class="nav-icon" aria-hidden="true">01</span><span>四項藍圖</span></a>
+          <a class="docs-sidebar-link" href="./details.html" aria-current="page"><span class="nav-icon" aria-hidden="true">↔</span><span>推・看・決・令</span></a>
+          <a class="docs-sidebar-link" href="./workflow.html"><span class="nav-icon" aria-hidden="true">→</span><span>完整流程</span></a>
+        </nav>
+        <p class="docs-nav-label">開發</p>
+        <nav class="docs-sidebar-nav" aria-label="開發">
+          <a class="docs-sidebar-link" href="./pipeline.html"><span class="nav-icon" aria-hidden="true">⌘</span><span>開發方法</span></a>
+          <a class="docs-sidebar-link" href="./templates.html"><span class="nav-icon" aria-hidden="true">▦</span><span>模板與案例</span></a>
+          <a class="docs-sidebar-link" href="./definition.html"><span class="nav-icon" aria-hidden="true">✓</span><span>完成驗收</span></a>
+            <a class="docs-sidebar-link" href="./optimization.html"><span class="nav-icon" aria-hidden="true">↻</span><span>驗收與優化</span></a>
+        </nav>
       </aside>
       <div class="docs-main">
-      <header class="topbar">
-        <div class="docs-breadcrumbs"><a href="./index.html">CEO Workbench Builder</a><span>/</span><span>詳細說明</span></div>
-        <nav class="topnav" aria-label="詳細頁導覽">
-          <a href="./questions.html">四個問題</a>
-          <a href="./workflow.html">工作流程</a>
-          <a href="./roles.html">角色插圖</a>
-          <a href="./references.html">靈感庫</a>
-          <a href="./pipeline.html">開發管線</a>
-          <a href="./use.html">使用方式</a>
-          <a href="./install.html">安裝教學</a>
-          <a class="nav-button" href="./index.html">回到首頁</a>
-        </nav>
+      <header class="docs-topbar">
+        <div class="docs-breadcrumbs"><a href="./index.html">CEO 駕駛艙</a><span>/</span><span>推・看・決・令</span></div>
+        <a class="docs-top-action" href="./workflow.html">下一頁：完整流程 ↗</a>
       </header>
 
       <main class="docs-article detail-article">
         <section class="detail-hero">
-          <p class="eyebrow">THE WORKBENCH LOOP</p>
-          <h1>一張圖看懂<br /><em>工作台怎麼運作</em></h1>
-          <p class="detail-hero-lead">工作台不是把資料堆在畫面上，而是讓每一個想法都能走完一條可追蹤的路：先記錄，再安排，接著發布與收集數據，最後復盤並開始下一輪</p>
+          <p class="eyebrow">CEO MODE / INTERFACE</p>
+          <h1>推・看・決・令<br /><em>CEO 的四個操作區</em></h1>
+          <p class="detail-hero-lead">這一頁介紹 CEO／老闆每天如何使用工作台：先收到關鍵事實，再看全局、做出判斷，最後把決策變成可追蹤的任務</p>
           <figure class="detail-figure">
-            <img src="./assets/workflow-explainer-v3.png" alt="去背工作流程圖：靈感／紀錄、腳本／任務、發布／通知、數據、復盤與下一輪判斷" />
-            <figcaption><span>圖：工作台五階段循環</span><span>所有階段都保留負責人、時間、狀態與證據</span></figcaption>
+            <img src="./assets/ceo-actions-explainer-v1.png" alt="CEO 工作台推看決令詳細說明圖：推送簡報、查看全局、確認方案、拆解任務與回報結果" />
+            <figcaption><span>圖：CEO 工作台四個操作區</span><span>從事實、判斷到任務執行都留下紀錄</span></figcaption>
           </figure>
         </section>
 
-        <section class="detail-section" id="loop-detail">
+        <section class="detail-section" id="actions-detail">
           <div class="detail-section-heading">
             <div>
-              <p class="eyebrow">01 / THE LOOP IN DETAIL</p>
-              <h2>每一步都要<br /><span>接得起來</span></h2>
+              <p class="eyebrow">01 / CEO INTERFACE</p>
+              <h2>四個操作區<br /><span>各自負責一件事</span></h2>
             </div>
-            <p>從一個靈感到一次復盤，中間不是五張卡片，而是一條有狀態、有責任、有結果的工作鏈</p>
+            <p>推、看、決、令不是四張漂亮卡片，而是 CEO 從掌握事實到推進執行的操作順序</p>
           </div>
-          <div class="detail-loop">
-            <article class="detail-stage">
+          <div class="action-loop">
+            <article class="action-stage action-stage-push">
               <span class="detail-stage-number">01</span>
-              <h3>靈感／紀錄</h3>
-              <p>把想法、需求、觀察或選題收進系統，不讓重要資訊只留在聊天記錄或腦中</p>
-              <dl><dt>要記錄</dt><dd>來源、建立者、時間、背景</dd><dt>完成判定</dt><dd>知道這件事為何要做</dd></dl>
+              <h3>推｜今日簡報</h3>
+              <p>把最需要 CEO 注意的事主動推到眼前，不用先問人或翻找資料</p>
+              <dl><dt>看到什麼</dt><dd>重點摘要、異常提醒、待決事項</dd><dt>要能追溯</dt><dd>資料時間、來源、負責人與理由</dd></dl>
             </article>
-            <article class="detail-stage">
+            <article class="action-stage action-stage-see">
               <span class="detail-stage-number">02</span>
-              <h3>腳本／任務</h3>
-              <p>把想法變成可執行內容，寫清楚步驟、負責人、期限與交付標準</p>
-              <dl><dt>要記錄</dt><dd>目的、步驟、交付物、驗收條件</dd><dt>完成判定</dt><dd>有人知道下一步怎麼做</dd></dl>
+              <h3>看｜全局進度</h3>
+              <p>把客戶、專案、投放、回款與部門任務放在同一個經營視角</p>
+              <dl><dt>看到什麼</dt><dd>目前值、趨勢、目標差距與異常</dd><dt>要能判斷</dt><dd>最後更新時間與資料負責人</dd></dl>
             </article>
-            <article class="detail-stage">
+            <article class="action-stage action-stage-decide">
               <span class="detail-stage-number">03</span>
-              <h3>發布／通知</h3>
-              <p>設定要發布或通知的對象、內容與時間；正式送出前保留確認關卡</p>
-              <dl><dt>要記錄</dt><dd>對象、排程、確認人、執行狀態</dd><dt>完成判定</dt><dd>通知結果可查、可重試</dd></dl>
+              <h3>決｜事實與方案</h3>
+              <p>先看已知事實與影響，再比較方案，由 CEO 做最後判斷</p>
+              <dl><dt>看到什麼</dt><dd>證據、影響、選項與 AI 建議</dd><dt>要留下</dt><dd>同意、修改、否決或延後的紀錄</dd></dl>
             </article>
-            <article class="detail-stage">
+            <article class="action-stage action-stage-command">
               <span class="detail-stage-number">04</span>
-              <h3>數據</h3>
-              <p>發布後持續收集實際結果，讓系統知道事情有沒有照預期發生</p>
-              <dl><dt>要記錄</dt><dd>指標、數值、來源、觀測時間</dd><dt>完成判定</dt><dd>目標與實際結果可比較</dd></dl>
+              <h3>令｜拆解任務</h3>
+              <p>把 CEO 確認的決策拆成任務，清楚交給負責人並追蹤執行</p>
+              <dl><dt>交代什麼</dt><dd>負責人、期限、交付物與驗收條件</dd><dt>要追蹤</dt><dd>收到、開始、完成、逾期或卡住</dd></dl>
             </article>
-            <article class="detail-stage">
-              <span class="detail-stage-number">05</span>
-              <h3>復盤</h3>
-              <p>整理成效、風險、阻塞與學習，留下下一輪可以直接使用的判斷</p>
-              <dl><dt>要記錄</dt><dd>結果、原因、學習、下一步</dd><dt>完成判定</dt><dd>產生下一個可執行動作</dd></dl>
-            </article>
-          </div>
-        </section>
-
-        <section class="detail-section" id="workbench-detail">
-          <div class="detail-workbench">
-            <figure class="detail-workbench-figure">
-              <img src="./assets/ceo-workbench-dashboard-v3.png" alt="CEO 工作台去背流程圖，包含事實、推、看、決、令與任務執行" />
-            </figure>
-            <div class="detail-workbench-copy">
-              <p class="eyebrow">02 / WHAT THE CEO SEES</p>
-              <h2>最後不是看數字<br /><span>是知道要做什麼</span></h2>
-              <p>CEO 進入工作台後，先看到今日最重要的事，再查看全局進度、風險與待決策事項，AI 可以整理事實與提出建議，但正式決策與通知仍由 CEO 確認</p>
-              <ul class="detail-points">
-                <li>今日簡報：先推送最需要注意的事項</li>
-                <li>風險提醒：標示來源、時間、負責人與理由</li>
-                <li>待決策：列出事實、方案與影響</li>
-                <li>任務執行：追蹤收到、開始、完成與卡住</li>
-              </ul>
-            </div>
           </div>
         </section>
 
@@ -121,8 +104,8 @@
             <p>設計稿、MCP 與 Agent 規劃都要成為開發輸入，網站與手機 App 才能沿用同一套產品規則</p>
           </div>
           <figure class="development-pipeline-figure">
-            <img src="./assets/development-pipeline-v3.png" alt="去背開發流程詳細說明圖：PM Skill 加 grill-me、設計源文件、MCP、Agent 規劃、D2C 開發" />
-            <figcaption><b>開發交接明圖</b><span>圖片內已標示可編輯、可複用、可落地</span></figcaption>
+            <img src="./assets/details-handoff-explainer-v1.png" alt="詳細說明頁開發交接圖：設計源文件、MCP 讀取、Agent 拆任務、Web 落地與手機 App" />
+            <figcaption><b>設計交接說明圖</b><span>圖片內已標示同一套資料如何接到 Web 與 App</span></figcaption>
           </figure>
           <div class="pipeline-phases" aria-label="開發前到開發落地的三個階段">
             <article class="pipeline-phase phase-think">
@@ -189,10 +172,11 @@
       </main>
 
       <footer class="footer">
-        <span>CEO Workbench Builder</span>
+        <span>CEO 駕駛艙</span>
         <span>Built for workflows that keep moving</span>
       </footer>
       </div>
     </div>
+      <script src="./site.js" defer></script>
   </body>
 </html>

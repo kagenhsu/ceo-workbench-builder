@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CEO 駕駛艙同一套系統的三種工作台介面、模板與實作案例" />
+    <title>三種工作台介面｜CEO 駕駛艙</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="docs-site">
+    <div class="docs-shell">
+      <aside class="docs-sidebar">
+        <a class="docs-sidebar-brand" href="./index.html">
+          <img class="brand-logo" src="./assets/ceo-cockpit-logo-v4.png" alt="CEO 駕駛艙標誌" />
+          <span><strong>CEO 駕駛艙</strong><small>開發 Skill</small></span>
+        </a>
+          <p class="docs-nav-label">開始</p>
+          <nav class="docs-sidebar-nav" aria-label="開始">
+            <a class="docs-sidebar-link" href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>網站首頁</span></a>
+            <a class="docs-sidebar-link" href="./install.html"><span class="nav-icon" aria-hidden="true">◌</span><span>安裝教學</span></a>
+            <a class="docs-sidebar-link" href="./use.html"><span class="nav-icon" aria-hidden="true">?</span><span>使用教學</span></a>
+            <a class="docs-sidebar-link" href="./prompts.html"><span class="nav-icon" aria-hidden="true">✎</span><span>提示詞中心</span></a>
+            <a class="docs-sidebar-link" href="./safety.html"><span class="nav-icon" aria-hidden="true">!</span><span>安全邊界</span></a>
+          </nav>
+          <p class="docs-nav-label">認識</p>
+          <nav class="docs-sidebar-nav" aria-label="認識">
+            <a class="docs-sidebar-link" href="./skill.html"><span class="nav-icon" aria-hidden="true">✦</span><span>Skill 功能</span></a>
+            <a class="docs-sidebar-link" href="./roles.html"><span class="nav-icon" aria-hidden="true">◎</span><span>角色與責任</span></a>
+            <a class="docs-sidebar-link" href="./references.html"><span class="nav-icon" aria-hidden="true">◈</span><span>靈感庫</span></a>
+          </nav>
+          <p class="docs-nav-label">方法</p>
+          <nav class="docs-sidebar-nav" aria-label="方法">
+            <a class="docs-sidebar-link" href="./questions.html"><span class="nav-icon" aria-hidden="true">01</span><span>四項藍圖</span></a>
+            <a class="docs-sidebar-link" href="./details.html"><span class="nav-icon" aria-hidden="true">↔</span><span>推・看・決・令</span></a>
+            <a class="docs-sidebar-link" href="./workflow.html"><span class="nav-icon" aria-hidden="true">→</span><span>完整流程</span></a>
+          </nav>
+          <p class="docs-nav-label">開發</p>
+          <nav class="docs-sidebar-nav" aria-label="開發">
+            <a class="docs-sidebar-link" href="./pipeline.html"><span class="nav-icon" aria-hidden="true">⌘</span><span>開發方法</span></a>
+            <a class="docs-sidebar-link" href="./templates.html" aria-current="page"><span class="nav-icon" aria-hidden="true">▦</span><span>模板與案例</span></a>
+            <a class="docs-sidebar-link" href="./definition.html"><span class="nav-icon" aria-hidden="true">✓</span><span>完成驗收</span></a>
+            <a class="docs-sidebar-link" href="./optimization.html"><span class="nav-icon" aria-hidden="true">↻</span><span>驗收與優化</span></a>
+          </nav>
+      </aside>
+      <div class="docs-main">
+        <header class="docs-topbar">
+          <div class="docs-breadcrumbs"><a href="./index.html">CEO 駕駛艙</a><span>/</span><span>模板與案例</span></div>
+          <a class="docs-top-action" href="./pipeline.html">上一頁：開發管線 ↗</a>
+        </header>
+        <main class="docs-article">
+          <section class="docs-article-hero">
+            <p class="eyebrow">07 / ROLE-BASED TEMPLATES</p>
+            <h1>同一套系統<br /><em>三種工作台介面</em></h1>
+            <p class="docs-article-lead">CEO 駕駛艙共用同一套資料與流程，再依角色呈現不同首頁、可做動作與回報方式，讓每個人只看見自己需要推進的工作</p>
+          </section>
+          <section class="docs-article-section role-cockpit-section">
+            <p class="eyebrow">ONE SYSTEM / THREE VIEWS</p>
+            <h2>同一筆資料<br /><em>依角色改變視角</em></h2>
+            <p class="role-cockpit-lead">不是做三套系統，而是讓 CEO、主管與執行者在同一條流程上看到不同重點</p>
+            <div class="role-cockpit-grid">
+              <article class="role-cockpit-card role-cockpit-ceo">
+                <header><span>01 / SEE</span><b>CEO／老闆</b></header>
+                <div class="role-screen">
+                  <div class="role-screen-top"><strong>今日經營簡報</strong><i>● 需要判斷</i></div>
+                  <div class="role-screen-metrics"><span><b>3</b>待決事項</span><span><b>2</b>高風險</span><span><b>86%</b>整體進度</span></div>
+                  <div class="role-screen-list"><span>客戶跟進異常 <em>看事實</em></span><span>專案延期風險 <em>做決定</em></span><span>本週回款差距 <em>看趨勢</em></span></div>
+                </div>
+                <div class="role-cockpit-detail"><strong>首頁看什麼</strong><span>全局、趨勢、風險與待決策事項</span><strong>可以做什麼</strong><span>同意、修改、否決或延後</span></div>
+              </article>
+              <article class="role-cockpit-card role-cockpit-manager">
+                <header><span>02 / SHAPE</span><b>主管／負責人</b></header>
+                <div class="role-screen">
+                  <div class="role-screen-top"><strong>部門工作佇列</strong><i>● 需要安排</i></div>
+                  <div class="role-screen-metrics"><span><b>8</b>進行中</span><span><b>2</b>卡住</span><span><b>5</b>待分派</span></div>
+                  <div class="role-screen-list"><span>任務 A <em>指派負責人</em></span><span>任務 B <em>補交付條件</em></span><span>任務 C <em>回報進度</em></span></div>
+                </div>
+                <div class="role-cockpit-detail"><strong>首頁看什麼</strong><span>部門任務、工作量、期限與卡點</span><strong>可以做什麼</strong><span>補資料、拆任務、安排期限</span></div>
+              </article>
+              <article class="role-cockpit-card role-cockpit-executor">
+                <header><span>03 / DO</span><b>執行者／員工</b></header>
+                <div class="role-screen">
+                  <div class="role-screen-top"><strong>我的今日任務</strong><i>● 立即執行</i></div>
+                  <div class="role-screen-metrics"><span><b>4</b>待完成</span><span><b>1</b>今日到期</span><span><b>2</b>已完成</span></div>
+                  <div class="role-screen-list"><span>完成客戶回覆 <em>開始工作</em></span><span>上傳專案結果 <em>提交驗收</em></span><span>遇到資料缺口 <em>回報卡點</em></span></div>
+                </div>
+                <div class="role-cockpit-detail"><strong>首頁看什麼</strong><span>我的任務、步驟、期限與交付物</span><strong>可以做什麼</strong><span>開始、完成、提交或回報卡點</span></div>
+              </article>
+            </div>
+            <div class="role-cockpit-rule"><b>共用底層</b><span>同一筆資料依角色顯示不同視角，權限、異動紀錄與驗收條件保持一致</span></div>
+          </section>
+          <section class="docs-article-section">
+            <figure class="topic-explainer topic-explainer-skill"><img src="./assets/templates-role-cockpits-v1.png" alt="同一套 CEO 駕駛艙三種工作台介面詳細說明圖：CEO 看全局、主管安排任務、執行者回報結果，共用資料與流程" /><figcaption><b>三種工作台介面說明圖</b><span>共用資料與流程，依角色改變操作重點</span></figcaption></figure>
+            <h2>三種角色模板</h2>
+            <div class="standalone-table">
+              <div class="standalone-table-row"><b>01</b><strong>CEO／老闆工作台</strong><span>今日簡報、全局趨勢、異常風險、待決事項與執行回報，負責確認判斷與正式決策</span></div>
+              <div class="standalone-table-row"><b>02</b><strong>主管／負責人工作台</strong><span>部門資料、任務佇列、負責人、期限與卡點，負責補資料、拆任務與安排執行</span></div>
+              <div class="standalone-table-row"><b>03</b><strong>執行者／員工工作台</strong><span>我的任務、工作步驟、交付物、驗收條件與回報入口，負責執行、提交與回報阻塞</span></div>
+            </div>
+          </section>
+          <section class="docs-article-section">
+            <p class="eyebrow">THREE ROLE CASES</p>
+            <h2>三個角色<br /><em>各自怎麼使用</em></h2>
+            <div class="case-list">
+              <article class="case-card case-card-blue">
+                <header class="case-card-head"><div><span>CASE 01 / SEE</span><h3>CEO／老闆</h3></div><b>看全局與決策</b></header>
+                <p class="case-card-intro">讓老闆先看見最重要的事與風險，再確認決策並追蹤任務有沒有開始執行</p>
+                <div class="case-flow">
+                  <div class="case-flow-step"><b>看到</b><strong>今日經營簡報</strong><span>客戶、專案、行銷、回款與任務異常</span></div>
+                  <div class="case-flow-step"><b>判斷</b><strong>推 → 看 → 決</strong><span>確認事實、比較方案與決定下一步</span></div>
+                  <div class="case-flow-step"><b>交辦</b><strong>確認任務草稿</strong><span>負責人、期限、交付物與驗收條件</span></div>
+                  <div class="case-flow-step"><b>驗收</b><strong>執行回報</strong><span>已收到、已開始、卡住或需要介入</span></div>
+                </div>
+              </article>
+              <article class="case-card case-card-yellow">
+                <header class="case-card-head"><div><span>CASE 02 / SHAPE</span><h3>主管／負責人</h3></div><b>補資料與安排</b></header>
+                <p class="case-card-intro">讓主管把 CEO 的決策與部門資料整理成可執行任務，安排負責人與期限並處理卡點</p>
+                <div class="case-flow">
+                  <div class="case-flow-step"><b>收到</b><strong>決策與資料</strong><span>來源、目標、影響範圍與待確認事項</span></div>
+                  <div class="case-flow-step"><b>拆解</b><strong>決策 → 任務</strong><span>步驟、負責人、期限與交付內容</span></div>
+                  <div class="case-flow-step"><b>安排</b><strong>確認通知</strong><span>通知對象、時間、內容與 CEO 確認狀態</span></div>
+                  <div class="case-flow-step"><b>回報</b><strong>部門進度</strong><span>已開始、逾期、卡點與需要升級事項</span></div>
+                </div>
+              </article>
+              <article class="case-card case-card-red">
+                <header class="case-card-head"><div><span>CASE 03 / DO</span><h3>執行者／員工</h3></div><b>執行與回報</b></header>
+                <p class="case-card-intro">讓執行者只看到自己要完成的任務、交付物與驗收條件，遇到資料缺口就回報卡點</p>
+                <div class="case-flow">
+                  <div class="case-flow-step"><b>收到</b><strong>我的今日任務</strong><span>任務目的、步驟、期限與交付內容</span></div>
+                  <div class="case-flow-step"><b>執行</b><strong>開始 → 完成</strong><span>依任務步驟工作並更新執行狀態</span></div>
+                  <div class="case-flow-step"><b>交付</b><strong>提交驗收</strong><span>交付物、證據、完成時間與驗收條件</span></div>
+                  <div class="case-flow-step"><b>回報</b><strong>卡點與結果</strong><span>資料缺口、阻塞原因與下一步需求</span></div>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="docs-article-section">
+            <div class="resource-note"><b>設計原則</b><span>三個角色共用同一套資料、權限、狀態與驗收規則，只調整首頁重點、可做動作與回報方式，不把三個角色做成三套互相分離的系統</span></div>
+          </section>
+        </main>
+        <footer class="footer"><span>CEO 駕駛艙</span><span>One system, three workbench views</span></footer>
+      </div>
+    </div>
+      <script src="./site.js" defer></script>
+  </body>
+</html>
