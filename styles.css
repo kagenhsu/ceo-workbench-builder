@@ -1130,6 +1130,7 @@ body.docs-site { overflow-x: hidden; }
 .topic-explainer-references { border-top-color: var(--amber); }
 .topic-explainer-skill { border-top-color: var(--red); }
 .topic-explainer-definition { border-top-color: var(--mint); }
+.topic-explainer-safety { border-top-color: var(--red); }
 .docs-article-section:has(.topic-explainer) { align-content: start; }
 
 /* Homepage is the product entry, not the full documentation */
