@@ -1017,3 +1017,27 @@ body.docs-site { overflow-x: hidden; }
 /* One documentation version: the homepage is the directory, not a second landing page */
 .docs-site.site-home main > .product-page { display: none !important; }
 .docs-site.site-home main > .docs-home-directory { display: block !important; }
+.docs-site.site-home .site-home-entry { max-width: 1100px; min-height: 0; margin: 0 auto; padding: 0 56px 96px; }
+.site-home-entry .docs-article-hero { min-height: calc(100vh - 62px); display: grid; align-content: center; padding: 82px 0; }
+.site-home-overview { display: grid; grid-template-columns: .8fr 1.2fr; gap: 10%; align-items: center; padding: 80px 0; border-bottom: 1px solid var(--line); }
+.site-home-overview-copy h2 { margin: 0 0 20px; color: var(--navy); font: 700 clamp(40px, 5vw, 68px)/1.08 var(--display); letter-spacing: -.05em; }
+.site-home-overview-copy h2 em { color: var(--blue); font-style: normal; }
+.site-home-overview-copy > p:not(.eyebrow) { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.85; }
+.site-home-actions { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-top: 30px; }
+.topic-explainer-home { margin: 0; }
+.topic-explainer-home img { max-height: 410px; }
+.site-home-principles { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+.site-home-principles > div { min-height: 130px; padding: 22px 20px 18px 0; border-right: 1px solid var(--line); }
+.site-home-principles > div + div { padding-left: 20px; }
+.site-home-principles > div:last-child { border-right: 0; }
+.site-home-principles b { display: block; margin-bottom: 16px; color: var(--blue); font: 700 11px var(--display); }
+.site-home-principles strong { display: block; margin-bottom: 4px; color: var(--navy); font: 700 18px var(--display); }
+.site-home-principles span { color: var(--muted); font-size: 11px; }
+@media (max-width: 820px) {
+  .docs-site.site-home .site-home-entry { padding: 0 20px 72px; }
+  .site-home-entry .docs-article-hero { min-height: calc(100vh - 54px); padding: 58px 0; }
+  .site-home-overview { grid-template-columns: 1fr; gap: 38px; padding: 56px 0; }
+  .site-home-principles { grid-template-columns: 1fr; }
+  .site-home-principles > div, .site-home-principles > div + div { padding: 18px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .site-home-principles > div:last-child { border-bottom: 0; }
+}
