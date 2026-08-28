@@ -1016,8 +1016,16 @@ body.docs-site { overflow-x: hidden; }
 }
 
 @media (max-width: 820px) {
-  .docs-site .docs-sidebar { position: relative; inset: auto; width: auto; height: auto; }
-  .docs-site .docs-main { margin-left: 0; }
+  .docs-site .docs-sidebar { position: fixed; inset: 0 auto 0 0; z-index: 50; width: 148px; height: 100vh; padding: 16px 10px 12px; border-right: 1px solid var(--line); border-bottom: 0; overflow-y: auto; }
+  .docs-site .docs-main { margin-left: 148px; }
+  .docs-sidebar-brand { gap: 7px; }
+  .docs-sidebar-brand .brand-logo { width: 30px; height: 27px; }
+  .docs-sidebar-brand strong { font-size: 12px; }
+  .docs-sidebar-brand small { font-size: 10px; }
+  .docs-sidebar-nav { display: grid; gap: 2px; margin-bottom: 16px; overflow: visible; white-space: normal; }
+  .docs-nav-label, .docs-sidebar-link { display: block; }
+  .docs-nav-label { margin-right: 4px; margin-left: 4px; }
+  .docs-sidebar-link { padding: 7px 4px; font-size: 11px; }
 }
 
 /* Skill product landing page */
