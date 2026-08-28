@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="規劃 CEO 駕駛艙 Skill 的 AI 模型、訂閱方式、工具、動作與權限" />
+    <title>規劃自己的 Skill｜CEO 駕駛艙</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="docs-site">
+    <div class="docs-shell">
+      <aside class="docs-sidebar">
+        <a class="docs-sidebar-brand" href="./index.html"><img class="brand-logo" src="./assets/ceo-cockpit-logo-v4.png" alt="CEO 駕駛艙標誌" /><span><strong>CEO 駕駛艙</strong><small>開發 Skill</small></span></a>
+        <p class="docs-nav-label">開始</p>
+        <nav class="docs-sidebar-nav" aria-label="開始"><a class="docs-sidebar-link" href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span><span>網站首頁</span></a><a class="docs-sidebar-link" href="./install.html"><span class="nav-icon" aria-hidden="true">◌</span><span>安裝教學</span></a><a class="docs-sidebar-link" href="./use.html"><span class="nav-icon" aria-hidden="true">?</span><span>使用教學</span></a><a class="docs-sidebar-link" href="./prompts.html"><span class="nav-icon" aria-hidden="true">✎</span><span>提示詞中心</span></a><a class="docs-sidebar-link" href="./safety.html"><span class="nav-icon" aria-hidden="true">!</span><span>安全邊界</span></a></nav>
+        <p class="docs-nav-label">認識</p>
+        <nav class="docs-sidebar-nav" aria-label="認識"><a class="docs-sidebar-link" href="./skill.html"><span class="nav-icon" aria-hidden="true">✦</span><span>Skill 功能</span></a><a class="docs-sidebar-link" href="./roles.html"><span class="nav-icon" aria-hidden="true">◎</span><span>角色與責任</span></a><a class="docs-sidebar-link" href="./references.html"><span class="nav-icon" aria-hidden="true">◈</span><span>靈感庫</span></a></nav>
+        <p class="docs-nav-label">方法</p>
+        <nav class="docs-sidebar-nav" aria-label="方法"><a class="docs-sidebar-link" href="./questions.html"><span class="nav-icon" aria-hidden="true">01</span><span>四項藍圖</span></a><a class="docs-sidebar-link" href="./details.html"><span class="nav-icon" aria-hidden="true">↔</span><span>推・看・決・令</span></a><a class="docs-sidebar-link" href="./workflow.html"><span class="nav-icon" aria-hidden="true">→</span><span>完整流程</span></a></nav>
+        <p class="docs-nav-label">開發</p>
+        <nav class="docs-sidebar-nav" aria-label="開發"><a class="docs-sidebar-link" href="./pipeline.html"><span class="nav-icon" aria-hidden="true">⌘</span><span>開發方法</span></a><a class="docs-sidebar-link" href="./templates.html"><span class="nav-icon" aria-hidden="true">▦</span><span>模板與案例</span></a><a class="docs-sidebar-link" href="./definition.html"><span class="nav-icon" aria-hidden="true">✓</span><span>完成驗收</span></a><a class="docs-sidebar-link" href="./optimization.html"><span class="nav-icon" aria-hidden="true">↻</span><span>驗收與優化</span></a></nav>
+      </aside>
+      <div class="docs-main">
+        <header class="docs-topbar"><div class="docs-breadcrumbs"><a href="./index.html">CEO 駕駛艙</a><span>/</span><span>規劃自己的 Skill</span></div><a class="docs-top-action" href="./skill.html">下一步：AI 介入系統 ↗</a></header>
+        <main class="docs-article">
+          <section class="docs-article-hero"><p class="eyebrow">02 / SKILL PLANNING</p><h1>先規劃 Skill<br /><em>再讓 AI 進入系統</em></h1><p class="docs-article-lead">Skill 不是一段模糊提示詞，而是把 AI 的任務、資料、工具、權限與確認流程寫成可重複使用的工作規則。</p></section>
+          <section class="docs-article-section"><div class="skill-planning-heading"><div><p class="eyebrow">先選擇 AI 使用方式</p><h2>有訂閱也能開始<br /><em>不一定要先買 API</em></h2></div><p>先確認你手上的 AI 是訂閱產品、平台連接、本機工具，還是可以由系統呼叫的 API，再決定要怎麼接入。</p></div><div class="skill-mode-grid"><article><b>01</b><strong>訂閱人工交接</strong><span>系統整理資料與提示詞，你複製到 ChatGPT、Gemini、Claude 或其他 AI，再把結果帶回來。</span></article><article><b>02</b><strong>平台內建連接</strong><span>平台支援連接器、OAuth、MCP 或自訂工具時，依授權範圍連接系統。</span></article><article><b>03</b><strong>API 自動呼叫</strong><span>後端安全呼叫 GPT、Gemini、Claude、MiniMax 或其他模型，適合固定流程。</span></article><article><b>04</b><strong>本機開發工具</strong><span>Codex、Claude Code、Copilot、WorkBuddy AI 等協助寫程式、測試與維護。</span></article></div></section>
+          <section class="docs-article-section"><p class="eyebrow">每個動作都要先定義</p><h2>讓 AI 知道<br /><em>可以做什麼、不可以做什麼</em></h2><div class="skill-action-table"><div class="skill-action-row skill-action-head"><b>動作</b><b>AI 可以做的事</b><b>最後權限</b></div><div class="skill-action-row"><strong>查詢營運狀況</strong><span>讀取進度、任務、風險與更新時間，產生摘要。</span><em>只讀</em></div><div class="skill-action-row"><strong>建立任務草稿</strong><span>把會議紀錄拆成任務、期限、負責人與待確認事項。</span><em>草稿，需確認</em></div><div class="skill-action-row"><strong>發送通知</strong><span>依確認內容準備通知對象、標題與訊息。</span><em>不得直接發送</em></div><div class="skill-action-row"><strong>發布或刪除</strong><span>只提出建議與風險，不直接執行高風險動作。</span><em>必須人工確認</em></div></div></section>
+          <section class="docs-article-section"><div class="skill-contract-card"><div><p class="eyebrow">一個 Skill 動作的設定範例</p><h2>整理本週營運</h2><p>使用者說「幫我整理這週哪些工作卡住」，Skill 先判斷要讀取哪些資料，再決定交給哪個 AI，最後回傳可以檢查的草稿。</p></div><pre><code>觸發：整理本週營運&#10;輸入：進度、任務、會議紀錄&#10;可用 AI：GPT／Gemini／Claude／MiniMax&#10;可用工具：查詢資料、產生草稿&#10;輸出：摘要、風險、待確認、下一步&#10;權限：只讀；寫入前必須確認&#10;紀錄：模型、時間、來源、結果</code></pre></div></section>
+          <section class="docs-article-section"><div class="standalone-grid"><div class="standalone-note"><b>模型可以替換</b><span>Skill 的任務規則、輸出格式與權限不能因為更換模型而消失。</span></div><div class="standalone-note"><b>訂閱也能開始</b><span>沒有 API 時，先用複製貼上與人工確認建立流程，之後再升級為 API 或平台連接。</span></div></div><p><a class="button button-primary" href="./skill.html">查看 AI 如何介入已開發系統 <span>↗</span></a></p></section>
+        </main>
+        <footer class="footer"><span>CEO 駕駛艙</span><span>先規劃 Skill，再連接 AI</span></footer>
+      </div>
+    </div>
+    <script src="./site.js" defer></script>
+  </body>
+</html>
