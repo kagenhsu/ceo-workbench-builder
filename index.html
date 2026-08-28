@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CEO／老闆工作台開發 Skill：先釐清需求，再從零建立可運作、可追蹤、可復盤的 Web 系統。" />
+    <title>CEO Workbench Builder｜先問清楚，再開始開發</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="回到首頁">
+          <span class="brand-mark">CW</span>
+          <span>CEO Workbench Builder</span>
+        </a>
+        <nav class="topnav" aria-label="主要導覽">
+          <a href="#questions">四個問題</a>
+          <a href="#flow">工作流程</a>
+          <a href="#use">使用方式</a>
+          <a class="nav-button" href="./SKILL.md">開啟 SKILL.md</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero section-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="signal-dot"></span> A development skill for real operating systems</p>
+            <h1>先問清楚，<br /><em>再開始開發。</em></h1>
+            <p class="hero-lead">不是先畫幾張漂亮卡片，而是先確認這個工作台要替誰、處理什麼、怎麼跑，以及最後要看見什麼。</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#questions">看四個問題 <span>↓</span></a>
+              <a class="text-link" href="https://github.com/kagenhsu/ceo-workbench-builder" target="_blank" rel="noreferrer">GitHub 專案 <span>↗</span></a>
+            </div>
+          </div>
+          <div class="hero-panel" aria-label="Skill 核心概念">
+            <div class="panel-kicker">THE OPERATING BRIEF</div>
+            <div class="panel-line"><span>01</span><strong>Who</strong><small>誰在用</small></div>
+            <div class="panel-line"><span>02</span><strong>What</strong><small>每天處理什麼</small></div>
+            <div class="panel-line"><span>03</span><strong>How</strong><small>事情怎麼運作</small></div>
+            <div class="panel-line active"><span>04</span><strong>Outcome</strong><small>最後看到什麼</small></div>
+            <div class="panel-note">未確認前<br /><b>不生成 UI、不選資料表、不寫程式。</b></div>
+          </div>
+        </section>
+
+        <section class="trust-strip" aria-label="產品定位">
+          <span>Codex／Claude Code 共用</span>
+          <span>Web first</span>
+          <span>可長期訪問</span>
+          <span>流程優先</span>
+        </section>
+
+        <section class="content-section" id="questions">
+          <div class="section-heading">
+            <p class="eyebrow">01 / BEFORE GENERATION</p>
+            <h2>開發者要先回答的<br /><span>四個問題</span></h2>
+            <p>這四項不是事後補充的文件，而是開始任何設計與程式碼以前，必須由開發者親自確認的產品 brief。</p>
+          </div>
+          <div class="question-grid">
+            <article class="question-card">
+              <div class="card-number">01</div>
+              <h3>誰在用？</h3>
+              <p>是學校、職場、創業還是創作？實際角色是誰？誰輸入資料、誰查看結果、誰確認發布或通知？</p>
+              <span class="card-tag">使用者／角色</span>
+            </article>
+            <article class="question-card">
+              <div class="card-number">02</div>
+              <h3>每天反覆處理什麼？</h3>
+              <p>是課程項目、工作項目、專案項目、選題，還是其他工作單位？一個項目需要哪些基本資料？</p>
+              <span class="card-tag">工作對象</span>
+            </article>
+            <article class="question-card">
+              <div class="card-number">03</div>
+              <h3>事情怎麼運作？</h3>
+              <p>從紀錄／靈感如何變成腳本／任務？如何安排、發布或通知？發布後如何記錄數據？什麼條件算完成？</p>
+              <span class="card-tag">狀態／責任</span>
+            </article>
+            <article class="question-card featured">
+              <div class="card-number">04</div>
+              <h3>最後看到什麼？</h3>
+              <p>最後要看進度、風險、成效、阻塞、待決事項或復盤？哪些結果會觸發下一個動作？</p>
+              <span class="card-tag">結果／下一步</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="flow-section" id="flow">
+          <div class="flow-intro">
+            <p class="eyebrow">02 / THE WORKFLOW</p>
+            <h2>讓系統真的<br /><span>跑起來</span></h2>
+            <p>工作台的價值不在單頁資訊，而在每個工作對象都能留下完整生命週期。從一個想法開始，走到可以檢查的結果。</p>
+          </div>
+          <div class="workflow" aria-label="靈感到復盤的五階段流程">
+            <div class="workflow-step">
+              <div class="step-top"><span>01</span><i>✦</i></div>
+              <h3>靈感／紀錄</h3>
+              <p>收進想法、需求、觀察或選題，保留來源、建立者與時間。</p>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="workflow-step">
+              <div class="step-top"><span>02</span><i>↗</i></div>
+              <h3>腳本／任務</h3>
+              <p>寫成目的、步驟、負責人、期限、交付物與驗收條件。</p>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="workflow-step">
+              <div class="step-top"><span>03</span><i>◉</i></div>
+              <h3>發布／通知</h3>
+              <p>設定對象、內容、時間與確認人，高風險動作不可自動越權。</p>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="workflow-step">
+              <div class="step-top"><span>04</span><i>∿</i></div>
+              <h3>數據</h3>
+              <p>發布後持續記錄實際結果、回應、進度或投入，附上來源與時間。</p>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="workflow-step final-step">
+              <div class="step-top"><span>05</span><i>✓</i></div>
+              <h3>復盤</h3>
+              <p>比較目標與結果，整理風險、阻塞、學習與下一步。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="split-section" id="use">
+          <div class="operator-card">
+            <p class="eyebrow">03 / HOW TO USE</p>
+            <h2>從 Skill 到<br /><span>完整系統</span></h2>
+            <ol class="use-list">
+              <li><b>啟用 Skill</b><span>使用 <code>$ceo-workbench-builder</code></span></li>
+              <li><b>回答四問</b><span>讓開發者定義真實使用情境</span></li>
+              <li><b>確認 brief</b><span>核對範圍、流程與待確認事項</span></li>
+              <li><b>建立 Web</b><span>從資料模型、權限、API 到頁面</span></li>
+              <li><b>驗收上線</b><span>先穩定網址／內網，再進入手機 App</span></li>
+            </ol>
+          </div>
+          <div class="ceo-card">
+            <div class="ceo-card-header"><span class="mini-status"></span> CEO MODE / EXAMPLE</div>
+            <h3>推・看・決・令</h3>
+            <p>當使用情境是 CEO／老闆，五階段流程會被整理成一個每天可使用的經營閉環。</p>
+            <div class="ceo-actions">
+              <div><strong>推</strong><span>今日簡報<br />風險提醒</span></div>
+              <div><strong>看</strong><span>全局進度<br />目標差距</span></div>
+              <div><strong>決</strong><span>事實與方案<br />CEO 拍板</span></div>
+              <div><strong>令</strong><span>拆成任務<br />追蹤執行</span></div>
+            </div>
+            <div class="ceo-footer">AI 提供建議，正式決策與通知仍由人確認。</div>
+          </div>
+        </section>
+
+        <section class="definition-section">
+          <div>
+            <p class="eyebrow">04 / DEFINITION OF DONE</p>
+            <h2>完成不是<br /><span>畫面出現。</span></h2>
+          </div>
+          <div class="definition-copy">
+            <p>一套真正完成的工作台，必須能讓使用者長期登入同一個網址，持續記錄、安排、發布、回收數據，並在復盤後開始下一輪工作。</p>
+            <div class="done-grid">
+              <span><i>✓</i> 資料有來源</span>
+              <span><i>✓</i> 流程有狀態</span>
+              <span><i>✓</i> 任務有負責人</span>
+              <span><i>✓</i> 結果能復盤</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta-section">
+          <p class="eyebrow">START WITH THE BRIEF</p>
+          <h2>不要先做卡片。<br /><em>先說清楚要怎麼工作。</em></h2>
+          <div class="cta-actions">
+            <a class="button button-primary" href="./SKILL.md">閱讀完整 Skill <span>↗</span></a>
+            <a class="button button-quiet" href="./README.md">查看使用說明 <span>↗</span></a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>CEO Workbench Builder</span>
+        <span>Built for workflows that keep moving.</span>
+      </footer>
+    </div>
+  </body>
+</html>
