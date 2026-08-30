@@ -121,10 +121,10 @@
     },
     'skill.html': {
       eyebrow: 'COPY TO START',
-      title: '啟用 Skill<br /><em>讓 AI 介入已開發系統</em>',
-      intro: '讓 AI 讀取允許的資料、提出草稿，再由負責人確認正式動作',
+      title: '啟用 Skill<br /><em>規劃 CEO 團隊模式</em>',
+      intro: '先整理可信事實與 AI 運作訊號，再由 CEO 確認決策與任務草稿',
       commands: '/ceo-workbench-builder',
-      prompt: '請啟用 /ceo-workbench-builder，檢查已開發系統要如何讓 AI 介入工作流程\n先確認使用者採用訂閱人工交接、平台內建連接、API 自動呼叫或本機開發工具\n再為每個 AI 動作定義觸發條件、輸入資料、資料來源、輸出格式、可讀／可寫範圍、確認人、錯誤回復與 audit log\nAI 可以查詢、整理、分析與產生草稿，但不得直接修改正式資料、發送通知、發布內容、付款、刪除或對外承諾\n如果只有 ChatGPT、Gemini、Claude 或其他訂閱，請產生可複製的資料包與提示詞；如果有 API、MCP 或平台連接，才規劃自動呼叫\n請先提出 AI 介入方案與待確認事項，未經確認不要連接正式服務或執行正式動作'
+      prompt: '請使用 /ceo-workbench-builder，規劃一個 CEO 團隊模式工作台。\n先釐清公司目標、資料來源、資料負責人、KPI、權限與人工核准點。\n以推、看、決、令設計流程；AI 只能提出有來源的建議，決策後只產生待確認任務草稿。\n黑燈工廠只產生可審核執行報告，不得自行通知、催辦或執行高風險動作。'
     },
   }
 
