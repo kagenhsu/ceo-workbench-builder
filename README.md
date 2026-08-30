@@ -22,6 +22,17 @@ CEO／老闆情境會再呈現為：
 
 一人模式不套用主管分派與員工管理介面，而是讓同一個人快速完成判斷、執行、數據回收與下一步決定
 
+## CEO 團隊模式：企業 AI 化不是多開幾個工具
+
+多人公司預設使用「推 → 看 → 決 → 令」把 AI 放進可追蹤的經營工作流：AI 先整理有來源、時間與理由的事實與建議，CEO 保留正式決策權，核准後才轉成任務，結果與回饋再改善下一次建議排序。
+
+- **推**：晨間簡報推送客戶、交付、現金、任務與已授權 AI 運作的異常；缺資料時標示待確認
+- **看**：一分鐘看見全局、趨勢、部門與 Agent／工作流狀態；只使用任務、交付、期限與阻塞等可驗證訊號，不評斷人格或「摸魚」
+- **決**：AI 提供事實、選項與理由；CEO 同意、修改、否決或延後。回饋只調整後續建議排序，能查看與重設，不會自動執行
+- **令**：已核准決策可轉成任務草稿；通知、外部寫入與 Agent 執行仍需依權限明確確認
+
+「黑燈工廠」是隔日可審核的執行報告，整理收到、開始、阻塞、逾期與待確認事項；它不會自行催辦、發訊息或替人做高風險決定。這套規範不承諾 AI 取代會議或自動管理公司，而是要求每個 AI 場景先定義業務目標、資料來源、資料負責人、KPI、權限、人工核准與回饋機制，先驗證一至兩個高價值工作流後再擴大。
+
 ## 安裝方式
 
 先從 GitHub 下載或 clone 本專案，將整個資料夾命名為 `ceo-workbench-builder`，放到 AI 開發工具能讀取的 skills 目錄
@@ -65,6 +76,15 @@ Windows 使用者可放在：
 6. 確認 brief 後才開始設計與寫程式；先完成 Web 版，再規劃手機 App
 
 每次開發都要要求 AI 回報「改了什麼、怎麼確認、尚未完成、下一步」，沒有資料時必須標示「待確認」，不可自行猜測
+
+若要建立 CEO 團隊模式，可使用：
+
+```text
+請使用 /ceo-workbench-builder，規劃一個 CEO 團隊模式工作台。
+先釐清公司目標、資料來源、資料負責人、KPI、權限與人工核准點。
+以推、看、決、令設計流程；AI 只能提出有來源的建議，決策後只產生待確認任務草稿。
+黑燈工廠只產生可審核執行報告，不得自行通知、催辦或執行高風險動作。
+```
 
 ## 可搭配的 Skill
 
@@ -182,6 +202,15 @@ Cloud Studio 的實際服務名稱、方案、區域、費用與正式發布狀�
 - AI 提供推論與建議，不代替 CEO 做正式決策
 - 任務可以先建立，正式通知前仍需確認
 - 不用人格、情緒或主觀態度判斷員工，只使用任務、交付與阻塞等可驗證訊號
+
+## 延伸閱讀
+
+以下資料是設計依據與延伸閱讀，不是法規意見，也不保證特定經營成效：
+
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：AI 系統生命週期中的可信度與風險管理
+- [OpenAI Human-in-the-loop guide](https://openai.github.io/openai-agents-python/human_in_the_loop/)：敏感工具動作的暫停、核准與拒絕模式
+- [OpenAI Practices for Governing Agentic AI Systems](https://cdn.openai.com/papers/practices-for-governing-agentic-ai-systems.pdf)：限制動作範圍、可讀性、監控與可中斷性
+- [McKinsey: The state of AI in 2025](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai?os=roku..)：工作流重設與企業層級 AI 價值的觀察
 
 完整規範請見 [`SKILL.md`](./SKILL.md)
 
